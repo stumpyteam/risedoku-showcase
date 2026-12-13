@@ -118,7 +118,7 @@ Rule effects use each rule's signature colour so the rule is recognisable in any
 
 - **Never stuck, never guessing:** a custom logic solver checks every screen before you see it. Bands are generated endlessly, and each one can be solved by logic alone with no guessing.
 - **Built natively for Android** with Kotlin and Jetpack Compose; a soft "clay" look drawn entirely in code.
-- **Everything stays on your phone.** The only online parts are Google Play Games leaderboards and achievements.
+- **No account, no ads, no tracking.** Your progress stays on your phone, with a copy in your own Google account if your phone's backup is on. Leaderboards and achievements use Google Play Games only if you sign in.
 - **Tested:** 36 automated tests, including screenshot tests that render the real screens shown above.
 
 ## Design rules
