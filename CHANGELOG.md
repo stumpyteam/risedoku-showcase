@@ -3,6 +3,7 @@
 Newest first. 1.0.0 is the Google Play launch; everything before it was a test build.
 
 ## 1.0 · Public launch (Dec 3 2026)
+- **Dec 13:** Risedoku Pro is now US$4.99 (it was US$1.99). Still one payment, still no ads.
 - **1.0.2:**
   - **Your progress has a backup.** Android's own backup is on, so a new phone can bring back scores, Journey stars and settings. Settings also has Save a backup file and Restore from a file, which work without a Google account.
   - On the first open, the game says what came back, or offers to restore from a file.
