@@ -1,19 +1,21 @@
 <p align="center"><img src="docs/banner.png" alt="Risedoku: endless sudoku where the board rises" width="100%"></p>
 
 <p align="center">
-  <img alt="Version" src="https://img.shields.io/badge/version-0.12.1-ff8a3d">
+  <img alt="Version" src="https://img.shields.io/badge/version-1.0.2-ff8a3d">
   <img alt="Platform" src="https://img.shields.io/badge/platform-Android%208%2B-3ddc84">
-  <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-2.0-7f52ff">
+  <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-2.2-7f52ff">
   <img alt="Jetpack Compose" src="https://img.shields.io/badge/Jetpack%20Compose-Material%203-4285f4">
-  <img alt="Tests" src="https://img.shields.io/badge/tests-36%20passing-2ea44f">
-  <img alt="Status" src="https://img.shields.io/badge/status-closed%20testing%20prep-ffd166">
+  <img alt="Tests" src="https://img.shields.io/badge/automated%20tests-84-2ea44f">
+  <a href="https://play.google.com/store/apps/details?id=com.stumpyteam.risedoku"><img alt="Status: live on Google Play" src="https://img.shields.io/badge/status-live%20on%20Google%20Play-2ea44f"></a>
 </p>
+
+<p align="center"><b><a href="https://play.google.com/store/apps/details?id=com.stumpyteam.risedoku">▶ Get Risedoku on Google Play</a></b><br><sub>Free, no ads. In English and French.</sub></p>
 
 **Risedoku** is an endless sudoku for Android. Solve a band of three rows by real logic, and it clears and slides away while a new band rises from below. The board keeps rising toward a danger line. Correct numbers and clears push it back down. Chain clears for combos, and don't let it touch the line.
 
 Every screen can be solved **by logic alone**, with no guessing, and the bands never run out.
 
-> This is the **public showcase** for Risedoku: screenshots, features and changelog. The game's source code is private. Coming to Google Play.
+> This is the **public showcase** for Risedoku: screenshots, features and changelog. The game's source code is private. **[Play it on Google Play](https://play.google.com/store/apps/details?id=com.stumpyteam.risedoku).**
 
 ---
 
@@ -34,7 +36,7 @@ All images are rendered by the app itself (screenshot tests), not mock-ups.
 
 <table>
 <tr>
-<td align="center"><img src="docs/screenshots/01-menu.png" width="200"><br><sub><b>Home</b>: daily goal, Play, Journey, Daily Challenge, event, Pro modes</sub></td>
+<td align="center"><img src="docs/screenshots/01-menu.png" width="200"><br><sub><b>Home</b>: Play, Journey, Daily Challenge, today's goal, Pro modes</sub></td>
 <td align="center"><img src="docs/screenshots/02-endless-blueberry.png" width="200"><br><sub><b>Endless</b> in Blueberry with charms playing</sub></td>
 <td align="center"><img src="docs/screenshots/05-journey-map.png" width="200"><br><sub><b>Journey</b>: the Sky climb map</sub></td>
 <td align="center"><img src="docs/screenshots/15-daily-challenge.png" width="200"><br><sub><b>Daily Challenge</b> with the monthly stamp card</sub></td>
@@ -54,12 +56,12 @@ All images are rendered by the app itself (screenshot tests), not mock-ups.
 <tr>
 <td align="center"><img src="docs/screenshots/14-level-result.png" width="200"><br><sub>Level result with goal notifications</sub></td>
 <td align="center"><img src="docs/screenshots/16-event.png" width="200"><br><sub>🎉 Harvest Festival event</sub></td>
-<td align="center"><img src="docs/screenshots/17-shop-themes.png" width="200"><br><sub>Shop · themes (with charm colours)</sub></td>
-<td align="center"><img src="docs/screenshots/18-shop-charms.png" width="200"><br><sub>Shop · charms</sub></td>
+<td align="center"><img src="docs/screenshots/17-shop-themes.png" width="200"><br><sub>Shop · live theme preview</sub></td>
+<td align="center"><img src="docs/screenshots/18-shop-charms.png" width="200"><br><sub>Fireworks charm in the Galaxy theme</sub></td>
 </tr>
 <tr>
 <td align="center"><img src="docs/screenshots/19-matcha.png" width="200"><br><sub>Matcha theme on the home screen</sub></td>
-<td align="center"><img src="docs/screenshots/20-pro.png" width="200"><br><sub>Risedoku Pro (US$1.99, one-time)</sub></td>
+<td align="center"><img src="docs/screenshots/20-pro.png" width="200"><br><sub>Galaxy, one of the 7 animated Pro themes</sub></td>
 <td align="center"><img src="docs/screenshots/21-achievements.png" width="200"><br><sub>🏆 Achievements</sub></td>
 <td align="center"><img src="docs/screenshots/22-remix.png" width="200"><br><sub>🔀 Endless Remix</sub></td>
 </tr>
@@ -71,7 +73,7 @@ All images are rendered by the app itself (screenshot tests), not mock-ups.
 </tr>
 </table>
 
-**Concept art (next update):** the effects with full lighting. [Rule effects](docs/concepts/rule-effects-lighting.png) · [Charms](docs/concepts/charms-lighting.png)
+**Concept art (planned):** the effects with full lighting. [Rule effects](docs/concepts/rule-effects-lighting.png) · [Charms](docs/concepts/charms-lighting.png)
 
 ---
 
@@ -103,23 +105,26 @@ Rule effects use each rule's signature colour so the rule is recognisable in any
 - **Sparks ✨** are the soft currency:
   - **Earned:** daily goals (≈ ✨53/day, ✨100 bonus every 7th streak day), Journey stars (✨10 per new star, paid once), achievements, and a ✨100 welcome bonus.
 - **Shop: themes.** Classic Light/Dark are free.
-  - **5 spark themes:** first one ✨500, then ✨1,000 each.
-  - **5 animated Pro themes:** Midnight Neon, Sakura, Cyberpunk, Dracula, Galaxy.
-- **Shop: charms.** 10 effects in 5 slots (clear burst, combo flair, line style, number pop, selection), ✨300–600 each. One per slot, and they stack. Plus **earned-only charms** from the Daily Challenge (monthly) and events.
-- **Risedoku Pro: US$1.99, one-time, no ads, never pay-to-win.**
+  - **6 spark themes:** Matcha, Blueberry, Coral Reef, Arctic Frost, Maple, Dracula. First one ✨500, then ✨1,000 each.
+  - **7 animated Pro themes:** Midnight Neon, Sakura, Cyberpunk, Aurora, Galaxy, Moonlit Pines, Christmas.
+  - **Live preview:** tap a theme to see the whole game screen in it before you buy.
+- **Shop: charms.** 19 effects in 8 slots (clear burst, combo flair, line style, number pop, selection, number style, tile shape, game-over badge), ✨300–800 each, plus Lightning with Pro. One per slot, and they stack. Plus **earned-only charms** from the Daily Challenge (monthly) and events.
+- **Risedoku Pro: US$4.99, one-time, no ads, never pay-to-win.**
   - Includes: Pro themes, the Lightning charm, 2× daily-goal sparks, Journey chapters 2–5, Endless Remix, Achievements and a supporter badge.
   - The endless game and its leaderboard stay **free and equal**.
 - **Google Play Games:**
   - **6 leaderboards:** High score, Daily Challenge, and 4 Remix boards.
   - **15 achievements**, 410 points.
-  - All drafts until launch. Private profiles get a one-card "go public" guide.
+  - Private profiles get a one-card "go public" guide.
 
 ## Under the hood
 
+- **Your run is saved:** leave any time, even if Android closes the app, and Continue picks it up.
+- **Your progress has a backup:** save it to a file and restore it from Settings, with no account needed.
 - **Never stuck, never guessing:** a custom logic solver checks every screen before you see it. Bands are generated endlessly, and each one can be solved by logic alone with no guessing.
 - **Built natively for Android** with Kotlin and Jetpack Compose; a soft "clay" look drawn entirely in code.
 - **No account, no ads, no tracking.** Your progress stays on your phone, with a copy in your own Google account if your phone's backup is on. Leaderboards and achievements use Google Play Games only if you sign in.
-- **Tested:** 36 automated tests, including screenshot tests that render the real screens shown above.
+- **Tested:** 84 automated tests, including screenshot tests that render the real screens shown above.
 
 ## Design rules
 
@@ -130,13 +135,18 @@ Rule effects use each rule's signature colour so the rule is recognisable in any
 
 ## Roadmap
 
-- [ ] **0.13:** lit rule effects and lit charms (one shared lighting system), plus a "Fancy effects" switch if needed
-- [ ] Animations for the 5 Pro themes
-- [ ] Google Play Billing for Pro (US$1.99)
-- [ ] Achievement icons; publish leaderboards and achievements
-- [ ] Spring and summer events; monthly charms for January–October
-- [ ] Closed test (12+ testers for 14 days), then launch
+**Done**
+- [x] Launched on Google Play (December 2026)
+- [x] Animations for all 7 Pro themes
+- [x] Google Play purchase for Pro (US$4.99, one-time)
+- [x] Leaderboards and achievements published, with their icons
+- [x] French
+
+**Next**
+- [ ] Lit rule effects and lit charms (one shared lighting system), plus a "Fancy effects" switch if needed
+- [ ] Spring and summer events
+- [ ] Monthly charms for January–October
 
 ---
 
-<sub>© 2026 Stumpy Team. All rights reserved. Version history: [CHANGELOG](CHANGELOG.md). The Dracula theme uses the Dracula colour palette (draculatheme.com); licence and credit are being checked before launch.</sub>
+<sub>© 2026 Stumpy Team. All rights reserved. Version history: [CHANGELOG](CHANGELOG.md). The Dracula theme uses the Dracula colour palette (draculatheme.com), used under the MIT licence and credited in the app. Google Play is a trademark of Google LLC.</sub>
